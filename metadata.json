@@ -1,0 +1,6 @@
+{
+  "name": "InsureTrust — AI Insurance Checker",
+  "description": "An AI-powered tool to scan insurance companies for legitimacy, claim settlement ratios, user complaints, and hospital network coverage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
